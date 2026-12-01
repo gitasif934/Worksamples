@@ -1,4 +1,3 @@
-# Worksamples
 # Technical Writing Portfolio
 
 This repository showcases selected technical writing and documentation samples developed across enterprise software, SAP ERP, industrial equipment, aviation, and business process environments.
